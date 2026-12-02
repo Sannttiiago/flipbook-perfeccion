@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flipbook Interactivo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="viewer">
+    <div class="book-stage" id="bookStage" aria-label="Visor de libro interactivo">
+      <div class="book" id="book">
+        <!-- Las páginas se generan desde script.js -->
+      </div>
+    </div>
+
+    <nav class="controls" aria-label="Controles del libro">
+  <button id="prevBtn" type="button" aria-label="Página anterior">←</button>
+  <span id="pageIndicator" class="indicator">Hoja 14 / 49</span>
+  <button id="nextBtn" type="button" aria-label="Página siguiente">→</button>
+
+  <span class="divider" aria-hidden="true">|</span>
+
+  <button id="zoomOutBtn" type="button" aria-label="Alejar zoom">−</button>
+  <button id="zoomResetBtn" type="button" class="zoom-label" aria-label="Restablecer zoom">100%</button>
+  <button id="zoomInBtn" type="button" aria-label="Acercar zoom">+</button>
+</nav>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
